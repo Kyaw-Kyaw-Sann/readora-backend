@@ -4,6 +4,14 @@ Readora Backend is the Spring Boot REST API for the Readora digital-library plat
 
 The API supports PDF books, audiobooks, reading and listening progress, favorites, reviews, rule-based recommendations, mock premium subscriptions, and a protected administration area.
 
+> **Related Links:** [Case Study](https://kyawkyawhsan.vercel.app/projects/readora) · [Mobile Repo](https://github.com/Kyaw-Kyaw-Sann/readora) · [Web & Admin Repo](https://github.com/Kyaw-Kyaw-Sann/readora-web)
+
+## Preview
+
+| Landing Page | Admin Dashboard |
+| --- | --- |
+| ![Readora Landing](https://kyawkyawhsan.vercel.app/images/projects/readora/ss1.png) | ![Readora Admin Dashboard](https://kyawkyawhsan.vercel.app/images/projects/readora/ss2.png) |
+
 ## Features
 
 ### Authentication and accounts
@@ -352,17 +360,10 @@ The required environment variables were not loaded. Use `run-backend.ps1`, expor
 
 Stop the existing process or change `server.port` in `application.properties` before starting another instance.
 
-## Related frontend
+## Related clients
 
-The Next.js landing page and admin dashboard are maintained separately:
-
-[Readora Web](https://github.com/Kyaw-Kyaw-Sann/readora-web)
-
-Configure that project with:
-
-```env
-NEXT_PUBLIC_API_URL=http://localhost:8080
-```
+- **Mobile App:** [Readora Mobile](https://github.com/Kyaw-Kyaw-Sann/readora)
+- **Web & Admin:** [Readora Web](https://github.com/Kyaw-Kyaw-Sann/readora-web) (`NEXT_PUBLIC_API_URL=http://localhost:8080`)
 
 ## Current scope
 
